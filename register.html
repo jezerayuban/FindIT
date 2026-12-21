@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-shape shape-one"></div>
+<div class="background-shape shape-two"></div>
+<div class="background-shape shape-three"></div>
+
+
+<div class="register-page">
+
+    <div class="top-brand">
+
+        <div class="brand-logo">
+            FI
+        </div>
+
+        <div>
+            <h1>FindIt</h1>
+            <p>Campus Lost &amp; Found</p>
+        </div>
+
+    </div>
+
+
+    <div class="register-container">
+
+        <div class="register-info">
+
+            <div class="small-label">
+                CAMPUS COMMUNITY
+            </div>
+
+            <h2>
+                Join FindIt.
+                <span>Reconnect.</span>
+            </h2>
+
+            <p>
+                Create your student account and become
+                part of a campus community that helps
+                lost belongings find their way home.
+            </p>
+
+
+            <div class="feature-box">
+
+                <div class="feature-icon">
+                    L
+                </div>
+
+                <div>
+                    <strong>Report Lost Items</strong>
+                    <small>
+                        Let the campus know what you've lost.
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="feature-box">
+
+                <div class="feature-icon">
+                    F
+                </div>
+
+                <div>
+                    <strong>Report Found Items</strong>
+                    <small>
+                        Help return belongings to their owners.
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="glass-note">
+
+                <span>●</span>
+
+                <div>
+                    <strong>For campus students</strong>
+
+                    <p>
+                        Use your student information
+                        to create your FindIt account.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="register-card">
+
+            <div class="card-top">
+
+                <div class="mini-logo">
+                    FI
+                </div>
+
+                <div class="secure-text">
+                    STUDENT REGISTRATION
+                </div>
+
+            </div>
+
+
+            <h3>Create your account</h3>
+
+            <p class="register-subtitle">
+                Enter your information to get started.
+            </p>
+
+
+            <form id="registerForm">
+
+
+                <div class="register-row">
+
+                    <div class="input-group">
+
+                        <label for="regName">
+                            Full Name
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-symbol">
+                                N
+                            </span>
+
+                            <input
+                                type="text"
+                                id="regName"
+                                name="regName"
+                                placeholder="Jezer P. Ayuban"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="regId">
+                            Student ID
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-symbol">
+                                #
+                            </span>
+
+                            <input
+                                type="text"
+                                id="regId"
+                                name="regId"
+                                placeholder="241-00590"
+                                pattern="[0-9]{3}-[0-9]{5}"
+                                required
+                            >
+
+                        </div>
+
+                        <small class="field-hint">
+                            Format: 123-45678
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="regEmail">
+                        Campus Email
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-symbol">
+                            @
+                        </span>
+
+                        <input
+                            type="email"
+                            id="regEmail"
+                            name="regEmail"
+                            placeholder="yourname@csucc.edu.ph"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="register-row">
+
+                    <div class="input-group">
+
+                        <label for="regPwd">
+                            Password
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-symbol">
+                                •
+                            </span>
+
+                            <input
+                                type="password"
+                                id="regPwd"
+                                name="regPwd"
+                                placeholder="At least 8 characters"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="registerPasswordToggle"
+                                aria-label="Show password"
+                            >
+                                <svg
+                                    id="registerEyeIcon"
+                                    viewBox="0 0 24 24"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M2.5 12s3.5-5.5 9.5-5.5S21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"
+                                    ></path>
+
+                                    <circle
+                                        cx="12"
+                                        cy="12"
+                                        r="2.5"
+                                    ></circle>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="regConfirm">
+                            Confirm Password
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <span class="input-symbol">
+                                •
+                            </span>
+
+                            <input
+                                type="password"
+                                id="regConfirm"
+                                name="regConfirm"
+                                placeholder="Re-enter password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="registerConfirmToggle"
+                                aria-label="Show password"
+                            >
+                                <svg
+                                    id="registerConfirmEyeIcon"
+                                    viewBox="0 0 24 24"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M2.5 12s3.5-5.5 9.5-5.5S21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"
+                                    ></path>
+
+                                    <circle
+                                        cx="12"
+                                        cy="12"
+                                        r="2.5"
+                                    ></circle>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="login-button register-submit"
+                >
+
+                    <span>
+                        Create Account
+                    </span>
+
+                    <span class="arrow">
+                        →
+                    </span>
+
+                </button>
+
+
+            </form>
+
+
+            <div class="divider">
+
+                <span>ALREADY REGISTERED?</span>
+
+            </div>
+
+
+            <a href="login.html" class="register-button">
+                Back to login
+            </a>
+
+
+            <p class="bottom-text">
+                Campus Lost &amp; Found System
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="bottom-stats">
+
+        <div class="stat">
+            <strong>JOIN</strong>
+            <span>Create your account</span>
+        </div>
+
+        <div class="stat-line"></div>
+
+        <div class="stat">
+            <strong>REPORT</strong>
+            <span>Share lost &amp; found items</span>
+        </div>
+
+        <div class="stat-line"></div>
+
+        <div class="stat">
+            <strong>RETURN</strong>
+            <span>Reconnect belongings</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+const registerPasswordToggle =
+    document.getElementById("registerPasswordToggle");
+
+const registerPasswordInput =
+    document.getElementById("regPwd");
+
+const registerEyeIcon =
+    document.getElementById("registerEyeIcon");
+
+
+const registerConfirmToggle =
+    document.getElementById("registerConfirmToggle");
+
+const registerConfirmInput =
+    document.getElementById("regConfirm");
+
+const registerConfirmEyeIcon =
+    document.getElementById("registerConfirmEyeIcon");
+
+
+function toggleRegisterPassword(input, button, icon) {
+
+    if (input.type === "password") {
+
+        input.type = "text";
+
+        icon.innerHTML = `
+            <path d="M3 3l18 18"></path>
+            <path d="M10.6 6.6A9.8 9.8 0 0 1 12 6.5c6 0 9.5 5.5 9.5 5.5a17.8 17.8 0 0 1-3.2 3.8"></path>
+            <path d="M6.2 6.2C3.9 8 2.5 12 2.5 12s3.5 5.5 9.5 5.5c1.5 0 2.8-.3 4-.8"></path>
+        `;
+
+        button.setAttribute(
+            "aria-label",
+            "Hide password"
+        );
+
+    } else {
+
+        input.type = "password";
+
+        icon.innerHTML = `
+            <path d="M2.5 12s3.5-5.5 9.5-5.5S21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"></path>
+            <circle cx="12" cy="12" r="2.5"></circle>
+        `;
+
+        button.setAttribute(
+            "aria-label",
+            "Show password"
+        );
+
+    }
+
+}
+
+
+if (registerPasswordToggle) {
+
+    registerPasswordToggle.addEventListener(
+        "click",
+        function() {
+
+            toggleRegisterPassword(
+                registerPasswordInput,
+                registerPasswordToggle,
+                registerEyeIcon
+            );
+
+        }
+    );
+
+}
+
+
+if (registerConfirmToggle) {
+
+    registerConfirmToggle.addEventListener(
+        "click",
+        function() {
+
+            toggleRegisterPassword(
+                registerConfirmInput,
+                registerConfirmToggle,
+                registerConfirmEyeIcon
+            );
+
+        }
+    );
+
+}
+
+</script>
+
+</body>
+</html>

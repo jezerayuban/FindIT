@@ -1,0 +1,126 @@
+﻿.recovery-layout {
+    width: min(480px, 92%);
+    margin: 45px auto;
+}
+
+.recovery-card {
+    background: #10362a;
+    border: 1px solid #476c56;
+    border-radius: 24px;
+    padding: 30px;
+    color: #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,.15);
+}
+
+.recovery-card h2 {
+    color: #e4c56c;
+    margin: 25px 0 12px;
+}
+
+.recovery-card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.recovery-card label {
+    display: block;
+    margin: 18px 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.recovery-card input:not([type="hidden"]),
+.recovery-card select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #1c4436;
+    color: white;
+    border: 1px solid #476c56;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.recovery-card img {
+    display: block;
+    max-width: 100%;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.recovery-card button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 10px;
+    background: #e4c56c;
+    color: #10362a;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.recovery-card button.secondary {
+    background: transparent;
+    border: 1px solid #476c56;
+    color: #e4c56c;
+}
+
+.recovery-card button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+.recovery-message {
+    padding: 13px;
+    border-radius: 8px;
+    color: #ffaaaa;
+    background: #492f2d;
+    margin: 15px 0;
+}
+
+.recovery-message.success {
+    color: #b7f3c5;
+    background: #214d35;
+}
+
+.recovery-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.recovery-links a {
+    color: #e4c56c;
+    font-size: 13px;
+}
+
+.recovery-footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 12px;
+    color: #a5b5aa;
+}
+
+.strength-track {
+    height: 7px;
+    border-radius: 10px;
+    background: #294e3d;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0;
+    transition: width .2s;
+}
+
+@media (max-width: 480px) {
+    .recovery-card {
+        padding: 20px;
+    }
+}
